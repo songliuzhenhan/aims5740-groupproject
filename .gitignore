@@ -1,0 +1,29 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+__pycache__/
+*.py[cod]
+*.so
+
+.env
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+
+# Training/experiment outputs
+wandb/
+logs/
+runs/
+
+# Model/checkpoint artifacts (already tracked ones will remain tracked)
+checkpoints/**/checkpoint-*/
+checkpoints/**/optimizer.pt
+checkpoints/**/scheduler.pt
+checkpoints/**/rng_state.pth
+
+# HF/torch caches (when accidentally generated inside repo)
+.cache/
+cache/
